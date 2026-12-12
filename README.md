@@ -17,6 +17,11 @@ The project aims to make patterns of corruption easier to understand by connecti
 - **Anonymous Reporting** — Support reporting without publicly exposing the identity of the reporter.
 - **AI-Assisted Analysis** — Potentially assist with categorization, duplicate detection, and report summarization without treating AI output as proof of an allegation.
 
+## ScreenShots
+<img width="981" height="899" alt="image" src="https://github.com/user-attachments/assets/6d875c89-e50a-4bc4-8654-33bab5ebf36c" />
+<img width="649" height="582" alt="image" src="https://github.com/user-attachments/assets/2ddbecb0-64c6-46b9-b5a7-fd9f11231c21" />
+<img width="662" height="637" alt="image" src="https://github.com/user-attachments/assets/d3446e4d-4d05-46e3-bc4f-c9bcf77938ae" />
+
 ## Verification System
 
 BribedIndia separates submitted allegations from corroborated patterns and verified reports.
